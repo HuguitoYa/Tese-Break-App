@@ -1,0 +1,98 @@
+
+{
+  "users": [
+    {
+      "id": "UID_EJEMPLO",
+      "name": "Usuario de prueba",
+      "email": "usuario@ejemplo.com",
+      "phone": "5500000000",
+      "role": "customer",
+      "createdAt": "TIMESTAMP_EJEMPLO"
+    }
+  ],
+  "products": [
+    {
+      "id": "molletes",
+      "name": "Molletes",
+      "description": "Molletes preparados",
+      "price": 35,
+      "category": "Desayunos",
+      "imageUrl": "",
+      "available": true
+    },
+    {
+      "id": "chilaquiles",
+      "name": "Chilaquiles",
+      "description": "Chilaquiles tradicionales",
+      "price": 45,
+      "category": "Desayunos",
+      "imageUrl": "",
+      "available": true
+    },
+    {
+      "id": "torta",
+      "name": "Torta",
+      "description": "Torta preparada",
+      "price": 40,
+      "category": "Comidas",
+      "imageUrl": "",
+      "available": true
+    },
+    {
+      "id": "sandwich",
+      "name": "Sándwich",
+      "description": "Sándwich preparado",
+      "price": 32,
+      "category": "Comidas",
+      "imageUrl": "",
+      "available": true
+    },
+    {
+      "id": "agua-natural",
+      "name": "Agua natural",
+      "description": "Agua natural",
+      "price": 18,
+      "category": "Bebidas",
+      "imageUrl": "",
+      "available": true
+    },
+    {
+      "id": "cafe",
+      "name": "Café",
+      "description": "Café caliente",
+      "price": 22,
+      "category": "Bebidas",
+      "imageUrl": "",
+      "available": true
+    },
+    {
+      "id": "papas",
+      "name": "Papas",
+      "description": "Papas preparadas",
+      "price": 25,
+      "category": "Snacks",
+      "imageUrl": "",
+      "available": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "PEDIDO_EJEMPLO",
+      "userId": "UID_EJEMPLO",
+      "orderNumber": "TB-EJEMPLO",
+      "items": [
+        {
+          "productId": "molletes",
+          "name": "Molletes",
+          "price": 35,
+          "quantity": 2,
+          "imageUrl": ""
+        }
+      ],
+      "total": 70,
+      "status": "Pendiente",
+      "pickupDateTime": "TIMESTAMP_EJEMPLO",
+      "createdAt": "TIMESTAMP_EJEMPLO"
+    }
+  ]
+}
