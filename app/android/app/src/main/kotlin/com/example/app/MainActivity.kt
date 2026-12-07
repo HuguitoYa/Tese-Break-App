@@ -1,4 +1,4 @@
-package com.example.app
+package mx.edu.tese.tesebreak
 
 import io.flutter.embedding.android.FlutterActivity
 
