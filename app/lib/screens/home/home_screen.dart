@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import '../orders/orders_screen.dart';
 import '../../models/cart_item.dart';
 import '../orders/cart_screen.dart';
 import '../../services/cart_service.dart';
@@ -442,19 +443,15 @@ Row(
 
   @override
   Widget build(BuildContext context) {
-    final List<Widget> pages = [
-      _buildHomeContent(),
-      _buildPlaceholder(
-        Icons.receipt_long,
-        'Mis pedidos',
-        'Aquí podrás consultar tus pedidos y su estado.',
-      ),
-      _buildPlaceholder(
-        Icons.person_outline,
-        'Mi perfil',
-        'Aquí podrás consultar y modificar tus datos personales.',
-      ),
-    ];
+   final List<Widget> pages = [
+  _buildHomeContent(),
+  const OrdersScreen(),
+  _buildPlaceholder(
+    Icons.person_outline,
+    'Mi perfil',
+    'Aquí podrás consultar y modificar tus datos personales.',
+  ),
+];
 
     return Scaffold(
       backgroundColor: Colors.white,

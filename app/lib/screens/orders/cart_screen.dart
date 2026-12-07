@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'checkout_screen.dart';
 import '../../models/cart_item.dart';
 import '../../services/cart_service.dart';
 
@@ -22,15 +23,6 @@ class CartScreen extends StatelessWidget {
       default:
         return Icons.restaurant;
     }
-  }
-
-  void _showMessage(BuildContext context, String message) {
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(
-        content: Text(message),
-        behavior: SnackBarBehavior.floating,
-      ),
-    );
   }
 
   Widget _buildCartItem(
@@ -290,11 +282,13 @@ class CartScreen extends StatelessWidget {
               height: 52,
               child: ElevatedButton(
                 onPressed: () {
-                  _showMessage(
-                    context,
-                    'La confirmación de pedidos estará disponible próximamente.',
-                  );
-                },
+  Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (context) => const CheckoutScreen(),
+    ),
+  );
+},
                 style: ElevatedButton.styleFrom(
                   backgroundColor: accentColor,
                   foregroundColor: Colors.white,
